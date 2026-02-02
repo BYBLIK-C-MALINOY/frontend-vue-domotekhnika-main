@@ -30,6 +30,7 @@ onMounted(getData)
 
 </script>
 
+
 <template>
   <main>
     <h1>Новости</h1>
