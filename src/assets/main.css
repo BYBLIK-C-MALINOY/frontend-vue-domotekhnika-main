@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#app {
+  max-width: 1139px;
+  margin: 0 auto;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:hover {
+  color: blueviolet;
+  transition: color 200ms ease-in-out;
+}
+
+main {
+  padding: 0px 10px;
+  display: flex;
+  flex-direction: column;
+  min-height: 87vh;
+}
+
+.news-columns {
+  column-count: 2;
+  column-gap: 80px;
+
+}
+
+.news-columns section {
+  break-inside: avoid;
+  margin-bottom: 40px;
+}
+
+section {
+  margin-bottom: 32px;
+  width: 550px;
+  height: 200px;
+  overflow: hidden;
+}
+
+button {
+  margin: auto;
+  margin-bottom: 32px;
+  width: 180px;
+  height: 47px;
+  display: block;
+  border-radius: 4px;
+  border-color: #CCCCCC;
+  background-color: white;
+}
+
+h1 {
+  margin-bottom: 8px;
+}
+
+img {
+  border-radius: 10px;
+}
+
+.app {
+  column-count: 2;
+  column-gap: 20px;
+}
